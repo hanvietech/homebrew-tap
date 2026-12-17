@@ -1,9 +1,9 @@
 class Jikimi < Formula
   desc "Source code security scanner that runs on the developer PC"
   homepage "https://jikimi.hanvietech.com"
-  url "https://jikimi.hanvietech.com/releases/cli/0.5.30/darwin-arm64/jikimi"
-  version "0.5.30"
-  sha256 "6e9f58a4115c328a2e8e0548da9559716cf2654dce88ebeeb7ac0f41246440cd"
+  url "https://jikimi.hanvietech.com/releases/cli/0.5.31/darwin-arm64/jikimi"
+  version "0.5.31"
+  sha256 "f03ded4001a18ed159f8cf01d00f2c93e961a657f2dd600ee3fa443823281edb"
 
   depends_on arch: :arm64
   depends_on :macos
